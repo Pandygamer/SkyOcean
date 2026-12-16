@@ -56,11 +56,15 @@ object GamblingConfig : CategoryKt("gambling") {
     }.duration(DurationUnit.SECONDS)
 
     init {
-        separator("$ARCHFIEND_SECTION.seperator")
+        separator("$ARCHFIEND_SECTION.separator")
     }
 
     var archfiendDoubleNothing by boolean(false) {
         this.translation = "$ARCHFIEND_SECTION.double_nothing"
+    }
+
+    var archfiendProfitCounter by boolean(false) {
+        this.translation = "$ARCHFIEND_SECTION.profit"
     }
 
     init {

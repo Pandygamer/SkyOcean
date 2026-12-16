@@ -2015,13 +2015,17 @@
           }
         },
         "archfiend_helmet": {
-          "seperator": {
+          "separator": {
             "@value": "Archfiend Helmet Gambling",
             "desc": ""
           },
           "double_nothing": {
             "@value": "Double or nothing counter",
             "desc": "shows a counter with how many times u doubled or got nothing"
+          },
+          "profit": {
+            "@value": "Archfiend profit counter",
+            "desc": "shows how many coins you gained/lost by using an archfiend helmet"
           }
         },
         "credits": {
