@@ -21,8 +21,9 @@ object ArchfiendHelmet {
     private val group = RemoteStrings.resolve()
     private val doubleRegex by group.regex("JACKPOT! You just DOUBLED an? (?<item>.+?)(?: x(?<amount>\\d+))?!")
     private val deleteRegex by group.regex("WOMP WOMP! You just DELETED an? (?<item>.+?)(?: x(?<amount>\\d+))?!")
-    private var doubledAmount = 0
-    private var deletedAmount = 0
+    private var doubledAmount = 0 //TODO write to file
+    private var deletedAmount = 0 //TODO write to file
+    private var profit: Long = 0
 
     @Subscription
     private fun onMessage(event: ChatReceivedEvent.Pre) {
@@ -33,12 +34,14 @@ object ArchfiendHelmet {
                 val id = SkyBlockId.fromName(match["item"] ?: return@match, dropLast = false) ?: return@match
                 val count = match["amount"].toIntValue().coerceAtLeast(1)
                 val totalValue = id.toItem().getItemValue().price * count
+                profit += totalValue
             }
             deleteRegex.match(event.text) -> deleteRegex.match(event.text) { match->
                 ++deletedAmount
                 val id = SkyBlockId.fromName(match["item"] ?: return@match, dropLast = false) ?: return@match
                 val count = match["amount"].toIntValue().coerceAtLeast(1)
                 val totalValue = id.toItem().getItemValue().price * count
+                profit -= totalValue
             }
         }
     }
