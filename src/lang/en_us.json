@@ -2007,6 +2007,16 @@
             "desc": "Changes the time the animation takes. (in seconds)"
           }
         },
+        "archfiend_helmet": {
+          "seperator": {
+            "@value": "Archfiend Helmet Gambling",
+            "desc": ""
+          },
+          "double_nothing": {
+            "@value": "Double or nothing counter",
+            "desc": "shows a counter with how many times u doubled or got nothing"
+          }
+        },
         "credits": {
           "@value": "Credits",
           "desc": [

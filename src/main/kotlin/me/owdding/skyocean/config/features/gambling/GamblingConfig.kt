@@ -50,6 +50,14 @@ object GamblingConfig : CategoryKt("gambling") {
     }.duration(DurationUnit.SECONDS)
 
     init {
+        separator("skyocean.config.gambling.archfiend_helmet.seperator")
+    }
+
+    var archfiendDoubleNothing by boolean(false) {
+        this.translation = "skyocean.config.gambling.archfiend_helmet.double_nothing"
+    }
+
+    init {
         separator("skyocean.config.gambling.credits")
     }
 }
