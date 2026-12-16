@@ -12,6 +12,7 @@ object GamblingConfig : CategoryKt("gambling") {
 
     const val DUNGEONS_SECTION = "dungeons"
     const val VANGUARDS_SECTION = "vanguard"
+    const val ARCHFIEND_SECTION = "archfiend_helmet"
 
     init {
         separator("$DUNGEONS_SECTION.separator")
@@ -55,11 +56,11 @@ object GamblingConfig : CategoryKt("gambling") {
     }.duration(DurationUnit.SECONDS)
 
     init {
-        separator("skyocean.config.gambling.archfiend_helmet.seperator")
+        separator("$ARCHFIEND_SECTION.seperator")
     }
 
     var archfiendDoubleNothing by boolean(false) {
-        this.translation = "skyocean.config.gambling.archfiend_helmet.double_nothing"
+        this.translation = "$ARCHFIEND_SECTION.double_nothing"
     }
 
     init {
